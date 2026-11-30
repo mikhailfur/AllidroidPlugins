@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-27T16:35:55.624Z",
+  "checkedAt": "2026-11-30T19:04:13.055Z",
   "repo": "Vendicated/Vencord",
   "branch": "main",
-  "commit": "ff5810de5ac334c912321d7528d6d923d28c2db5",
-  "commitDate": "2026-11-26T00:28:12Z",
-  "commitMessage": "Fix EditUsers compatibility with other plugins and reply previews",
+  "commit": "02579c42ad40e2beafe1fdab17e3ddcf81c57401",
+  "commitDate": "2026-11-30T02:03:19Z",
+  "commitMessage": "v1.15.20",
   "pluginCount": 168,
   "plugins": [
     "accountPanelServerProfile",
@@ -178,9 +178,7 @@
   ],
   "changes": {
     "changed": true,
-    "added": [
-      "editUsers"
-    ],
+    "added": [],
     "removed": []
   }
 }
