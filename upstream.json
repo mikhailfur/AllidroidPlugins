@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-03T07:08:04.509Z",
+  "checkedAt": "2026-12-04T14:46:05.637Z",
   "repo": "Vendicated/Vencord",
   "branch": "main",
-  "commit": "5ef41e5ad6b2a43dd0e29f5a7bc9e2e6cf83bde2",
-  "commitDate": "2026-12-02T00:27:01Z",
-  "commitMessage": "Fix Shiki, ValidUser & Unindent for new markdown parser",
+  "commit": "4a96887e7ce14119a5f48b5cf13819fc1908ba3b",
+  "commitDate": "2026-12-03T07:12:12Z",
+  "commitMessage": "improve Outdated Vesktop notification",
   "pluginCount": 168,
   "plugins": [
     "accountPanelServerProfile",
