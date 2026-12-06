@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-04T14:46:05.637Z",
+  "checkedAt": "2026-12-06T15:36:49.181Z",
   "repo": "Vendicated/Vencord",
   "branch": "main",
-  "commit": "4a96887e7ce14119a5f48b5cf13819fc1908ba3b",
-  "commitDate": "2026-12-03T07:12:12Z",
-  "commitMessage": "improve Outdated Vesktop notification",
+  "commit": "cc016948815d3eec824860949d1a53d7d428a807",
+  "commitDate": "2026-12-05T22:24:52Z",
+  "commitMessage": "v1.15.21",
   "pluginCount": 168,
   "plugins": [
     "accountPanelServerProfile",
