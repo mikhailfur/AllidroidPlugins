@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-06T15:36:49.181Z",
+  "checkedAt": "2026-12-09T20:49:48.734Z",
   "repo": "Vendicated/Vencord",
   "branch": "main",
-  "commit": "cc016948815d3eec824860949d1a53d7d428a807",
-  "commitDate": "2026-12-05T22:24:52Z",
-  "commitMessage": "v1.15.21",
+  "commit": "d2ca11f59747f1c4fb7c10a3fee62c2ef40186f2",
+  "commitDate": "2026-12-08T23:48:25Z",
+  "commitMessage": "v1.15.22",
   "pluginCount": 168,
   "plugins": [
     "accountPanelServerProfile",
