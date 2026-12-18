@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-15T01:31:05.622Z",
+  "checkedAt": "2026-12-18T12:38:05.210Z",
   "repo": "Vendicated/Vencord",
   "branch": "main",
-  "commit": "a27255465f7c22389c6347a666dce4d70153e520",
-  "commitDate": "2026-12-13T22:19:41Z",
-  "commitMessage": "chore: moderate GitHub issue comments",
+  "commit": "69557744dcd57933f60172bb725d8967eb2b1b9f",
+  "commitDate": "2026-12-18T00:24:13Z",
+  "commitMessage": "Badges: Fix showing custom badges in directory",
   "pluginCount": 168,
   "plugins": [
     "accountPanelServerProfile",
